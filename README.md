@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hola, soy Ing. Claiver Villabon 👋
 
-<!--
-**ClaiverVC17/ClaiverVC17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CEO & Founder de ClaiTech** — Ecosistema SaaS y Software B2B para PyMEs en Colombia.
 
-Here are some ideas to get you started:
+Creamos herramientas digitales simples y listas para usar desde el primer día, adaptadas a la realidad de pequeños y medianos comercios, salones y prestadores de servicios.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Proyectos en ClaiTech
+
+- **[Perccha](https://dev-gruccia-app.vercel.app/)** — Tienda virtual de moda, calzado y accesorios con catálogo optimizado para celular.
+- **[Sitta](https://app-sitta.vercel.app/)** — Agenda digital, métricas y gestión para peluquerías, salones de belleza y centros de estética.
+- **Solución para Talleres** *(Próximamente)* — Sistema integral para talleres de mecánica con órdenes de servicio, POS, inventario y portal para clientes.
+
+---
+
+### 📫 Contacto
+
+- **LinkedIn:** [linkedin.com/in/claiver-villabon](https://www.linkedin.com/in/claiver-villabon/)
+- **Email:** contacto@claitech.co
+- **Ubicación:** Colombia
